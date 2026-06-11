@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="8" fill="#1b2a4a"/>
+  <g transform="translate(11, 14)" fill="none" stroke="#c4953a" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Key bow (head) -->
+    <circle cx="9" cy="9" r="8"/>
+    <line x1="9" y1="3" x2="9" y2="6"/>
+    <line x1="3" y1="9" x2="6" y2="9"/>
+    <!-- Key shaft -->
+    <line x1="17" y1="9" x2="40" y2="9"/>
+    <!-- Key teeth -->
+    <line x1="33" y1="9" x2="33" y2="15"/>
+    <line x1="37" y1="9" x2="37" y2="14"/>
+  </g>
+</svg>
