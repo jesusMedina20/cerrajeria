@@ -38,17 +38,17 @@ export default function Footer() {
             <ul className="space-y-3 text-sm">
               <li>
                 <a href="tel:+584121234567" className="hover:text-white transition-colors">
-                  📞 0412-XXX-XXXX
+                  0412-XXX-XXXX
                 </a>
               </li>
               <li>
                 <a href="tel:+584241234567" className="hover:text-white transition-colors">
-                  📱 0424-XXX-XXXX
+                  0424-XXX-XXXX
                 </a>
               </li>
               <li>
                 <a href="mailto:contacto@cerrajerocaracas.com" className="hover:text-white transition-colors">
-                  ✉️ contacto@cerrajerocaracas.com
+                  contacto@cerrajerocaracas.com
                 </a>
               </li>
             </ul>
